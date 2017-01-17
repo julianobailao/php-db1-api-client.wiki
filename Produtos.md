@@ -77,3 +77,5 @@ $response = $client->products()
                    ->priceTableInfo()
                    ->get(1070);
 ```
+
+[← Unidades](https://github.com/julianobailao/php-db1-api-client/wiki/Unidades) | [Localidade e Endereços →](https://github.com/julianobailao/php-db1-api-client/wiki/Localidades---Endere%C3%A7os)

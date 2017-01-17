@@ -11,5 +11,6 @@ Espero que este package possa ajuda-lo a realizar sua integração com a api do 
 * [Unidades](https://github.com/julianobailao/php-db1-api-client/wiki/Unidades)
 
 ###Operacional
-* [Pessoas](https://github.com/julianobailao/php-db1-api-client/wiki/Pessoas)
 * [Produtos](https://github.com/julianobailao/php-db1-api-client/wiki/Produtos)
+* [Localidade e Endereços](https://github.com/julianobailao/php-db1-api-client/wiki/Localidades---Endere%C3%A7os)
+* [Pessoas](https://github.com/julianobailao/php-db1-api-client/wiki/Pessoas)

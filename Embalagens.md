@@ -18,3 +18,5 @@ Exibe os dados de 1 registro em específico, deve ser passado como parâmetro em
 // sendo 45 o id do registro em questão
 $response = $client->packages()->get(45);
 ```
+
+[← Marcas e Modelos](https://github.com/julianobailao/php-db1-api-client/wiki/Marcas-e-Modelos) | [Linhas de produtos →](https://github.com/julianobailao/php-db1-api-client/wiki/Linhas-de-produtos)

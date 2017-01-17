@@ -65,11 +65,15 @@ $response = $client->products()->delete(45);
 
 ##paginate
 ``` php
-$response = $client->products()->priceTableInfo()->paginate(['pageSize' => 100, 'start' => 0]);
+$response = $client->products()
+                   ->priceTableInfo()
+                   ->paginate(['pageSize' => 100, 'start' => 0]);
 ```
 
 ##get
 ``` php
 // sendo 1070 o id do produto
-$response = $client->products()->priceTableInfo()->get(1070);
+$response = $client->products()
+                   ->priceTableInfo()
+                   ->get(1070);
 ```

@@ -39,7 +39,10 @@ $response = $client->addresses()->cities(['pageSize' => 100, 'start' => 0]);
 
 ``` php
 // sendo 2054 o id da cidade
-$response = $api->addresses()->cities()->neighborhoods(2054)->paginate(['pageSize' => 100, 'start' => 0]);
+$response = $api->addresses()
+                ->cities()
+                ->neighborhoods(2054)
+                ->paginate(['pageSize' => 100, 'start' => 0]);
 ```
 
 ##get
@@ -70,14 +73,22 @@ $response = $neighborhood->save();
 
 ``` php
 // sendo 2054 o id da cidade, e 32169 o id do bairro
-$response = $api->addresses()->cities()->neighborhoods(2054)->streets(32169)->paginate(['pageSize' => 100, 'start' => 0]);
+$response = $api->addresses()
+                ->cities()
+                ->neighborhoods(2054)
+                ->streets(32169)
+                ->paginate(['pageSize' => 100, 'start' => 0]);
 ```
 
 ##get
 
 ``` php
 // sendo 2054 o id da cidade, 32169 o id do bairro e 722841 o id da rua
-$response = $api->addresses()->cities()->neighborhoods(2054)->streets(32169)->get(722841);
+$response = $api->addresses()
+                ->cities()
+                ->neighborhoods(2054)
+                ->streets(32169)
+                ->get(722841);
 ```
 
 ##create
@@ -85,7 +96,11 @@ Cria um novo registro.
 
 ``` php
 // sendo 2054 o id da cidade e 32169 o id do bairro
-$street = $api->addresses()->cities()->neighborhoods(2054)->streets(32169)->create();
+$street = $api->addresses()
+                ->cities()
+                ->neighborhoods(2054)
+                ->streets(32169)
+                ->create();
 
 // verifique a documentação da api para informações sobre os campos
 $street->fill([

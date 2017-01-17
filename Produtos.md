@@ -46,8 +46,9 @@ $product->fill([
   'field_name' => 'field_value',
 ]);
 
-// caso deseje atualizar alguns campos em específico, sugiro que ao invés de utilizar
-// o método fill, utilize desta forma:
+// caso deseje atualizar alguns campos em específico,
+// sugiro que ao invés de utilizar o método fill,
+// utilize desta forma:
 $product->field_name = 'field_value';
 $product->field = 'value';
 

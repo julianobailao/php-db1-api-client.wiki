@@ -39,3 +39,5 @@ $response = $client->brands()->models(45)->paginate();
 // sendo 45 o id da marca, e 142 o id do modelo
 $response = $client->brands()->models(45)->get(142);
 ```
+
+[← Categorias e Subcategorias](https://github.com/julianobailao/php-db1-api-client/wiki/Categorias-e-Subcategorias) | [Emalagens →](https://github.com/julianobailao/php-db1-api-client/wiki/Embalagens)

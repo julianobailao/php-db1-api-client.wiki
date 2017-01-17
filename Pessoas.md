@@ -93,3 +93,5 @@ Exibe uma lista dos valores padrão da pessoa. É necessário passar como parâm
 // sendo 81178 o id da pessoa em questão
 $response = $client->people()->defaultValues(81178);
 ```
+
+[← Localidade e Endereços](https://github.com/julianobailao/php-db1-api-client/wiki/Localidades---Endere%C3%A7os)

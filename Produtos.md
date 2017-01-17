@@ -60,3 +60,16 @@ Exclui um registro permanentemente.
 // sendo 45 o id do registro em questão.
 $response = $client->products()->delete(45);
 ```
+
+#Produto tabela de preço
+
+##paginate
+``` php
+$response = $client->products()->priceTableInfo()->paginate(['pageSize' => 100, 'start' => 0]);
+```
+
+##get
+``` php
+// sendo 1070 o id do produto
+$response = $client->products()->priceTableInfo()->get(1070);
+```

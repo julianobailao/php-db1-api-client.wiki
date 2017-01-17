@@ -18,3 +18,5 @@ Exibe os dados de 1 registro em específico, deve ser passado como parâmetro em
 // sendo 45 o id do registro em questão
 $response = $client->lines()->get(45);
 ```
+
+[← Embalagens](https://github.com/julianobailao/php-db1-api-client/wiki/Embalagens) | [Unidades →](https://github.com/julianobailao/php-db1-api-client/wiki/Unidades)

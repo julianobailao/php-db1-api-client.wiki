@@ -97,10 +97,10 @@ Cria um novo registro.
 ``` php
 // sendo 2054 o id da cidade e 32169 o id do bairro
 $street = $api->addresses()
-                ->cities()
-                ->neighborhoods(2054)
-                ->streets(32169)
-                ->create();
+              ->cities()
+              ->neighborhoods(2054)
+              ->streets(32169)
+              ->create();
 
 // verifique a documentação da api para informações sobre os campos
 $street->fill([

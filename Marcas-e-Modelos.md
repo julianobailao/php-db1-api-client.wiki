@@ -40,4 +40,4 @@ $response = $client->brands()->models(45)->paginate();
 $response = $client->brands()->models(45)->get(142);
 ```
 
-[← Categorias e Subcategorias](https://github.com/julianobailao/php-db1-api-client/wiki/Categorias-e-Subcategorias) | [Emalagens →](https://github.com/julianobailao/php-db1-api-client/wiki/Embalagens)
+[← Categorias e Subcategorias](https://github.com/julianobailao/php-db1-api-client/wiki/Categorias-e-Subcategorias) | [Embalagens →](https://github.com/julianobailao/php-db1-api-client/wiki/Embalagens)

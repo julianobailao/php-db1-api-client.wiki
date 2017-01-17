@@ -1,4 +1,4 @@
-#Marcas
+#Categorias
 
 ##Paginate
 Exibe uma página de registros, pode ser passado como parâmetro via array:
@@ -21,7 +21,7 @@ Exibe os dados de 1 registro em específico, deve ser passado como parâmetro em
 $response = $client->categories()->get(45);
 ```
 
-#Modelos
+#Subcategorias
 Dentro do endpoint de categorias, é possível também buscar pelas subcategorias de uma categoria em específico.
 
 ##Paginate

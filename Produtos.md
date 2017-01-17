@@ -1,5 +1,3 @@
-#Produtos
-
 ##Paginate
 Exibe uma página de registros, pode ser passado como parâmetro via array:
 

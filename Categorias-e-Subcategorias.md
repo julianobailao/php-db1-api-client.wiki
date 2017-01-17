@@ -39,3 +39,5 @@ $response = $client->categories()->subcategories(45)->paginate();
 // sendo 45 o id da categoria, e 142 o id da subcatgoria
 $response = $client->categories()->subcategories(45)->get(142);
 ```
+
+[← Instalação e Instância](https://github.com/julianobailao/php-db1-api-client/wiki/Instala%C3%A7%C3%A3o-e-Inst%C3%A2ncia) | [Marcas e Modelos →](https://github.com/julianobailao/php-db1-api-client/wiki/Marcas-e-Modelos)

@@ -54,3 +54,11 @@ $product->field = 'value';
 
 $response = $product->save();
 ```
+
+##Delete
+Exclui um registro permanentemente.
+
+``` php
+// sendo 45 o id do registro em questão.
+$response = $client->products()->delete(45);
+```
